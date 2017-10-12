@@ -1,5 +1,6 @@
 # Introducción 
-    Esta es una práctica que permitirá crear publicaciones y buscar sobre los autores y las publicaciones mismas. 
+    Esta es una práctica que permitirá crear publicaciones y buscar sobre los autores 
+    y las publicaciones mismas. 
 
 # Entities
 

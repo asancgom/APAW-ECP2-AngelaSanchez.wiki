@@ -9,7 +9,7 @@
 # API Rest
 
 ## Crear una publicación `POST /publisher/{id, title, city, date}`
->Admite varias veces la misma publicación, pero no llamadas sin publicación o con la publicación vacía>
+>Admite varias veces la misma publicación, pero no llamadas sin publicación o con la publicación vacía
 
 Ejemplo:`POST /publisher/{2, "Segunda publicación", "Madrid", "10/10/2017"}`
 
@@ -53,7 +53,7 @@ Ejemplo:`GET /publisher/{2}/date`
    - `BAD_REQUEST(400) {"error":"PublisherIdNotFoundException"} {"error":"RequestInvalidException"}` 
 
 ## Obtener el número de publicaciones de un autor `GET /publisher/{id}/sum`
->Si no hay publicaciones devuelve NaN>
+>Si no hay publicaciones devuelve NaN
 
 Ejemplo:`GET /publisher/{1}/sum`
 
@@ -66,10 +66,10 @@ Ejemplo:`GET /publisher/{1}/sum`
 
 
 ## Borrar una publicación `DELETE /publisher/{id}`
->Admite varias veces la misma publicación, pero no llamadas sin publicación o con la publicación vacía>
+>Devuelve en el cuerpo la publicación borrada
 
 Ejemplo:`DELETE /publisher/{2}`
->Devuelve en el cuerpo la publicación borrada>
+
 - Entrada:
    - Identificador de la publicación
 - Respuesta:

@@ -31,8 +31,8 @@ Ejemplo:`GET /publisher/{2}`
 - Respuesta si id no existe, id no entero:
    - `BAD_REQUEST(400) {"error":"PublisherIdNotFoundException"} {"error":"RequestInvalidException"}` 
 
-## Obtener la lista de publicaciones de un autor `GET /publisher/{id}/publisher`
-Ejemplo:`GET /publisher/{1}/publisher`
+## Obtener la lista de publicaciones de un autor `GET /author/{id}/publisher`
+Ejemplo:`GET /author/{1}/publisher`
 
 - Entrada:
    - Identificador del autor
@@ -52,10 +52,10 @@ Ejemplo:`GET /publisher/{2}/date`
 - Respuesta si id no existe, id no entero:
    - `BAD_REQUEST(400) {"error":"PublisherIdNotFoundException"} {"error":"RequestInvalidException"}` 
 
-## Obtener el número de publicaciones de un autor `GET /publisher/{id}/sum`
+## Obtener el número de publicaciones de un autor `GET /author/{id}/sum`
 >Si no hay publicaciones devuelve NaN
 
-Ejemplo:`GET /publisher/{1}/sum`
+Ejemplo:`GET /author/{1}/sum`
 
 - Entrada:
    - Identificador del autor
